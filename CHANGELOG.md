@@ -1,3 +1,8 @@
+# prettier-java-next-line 2.12.0
+
+## What's Changed
+* Merge upstream prettier-plugin-java 2.12.0, which updates tree-sitter-java-orchard to 0.5.25. Text blocks containing comment-like text such as `/* a "b" c */` or `// a "b` now format correctly.
+
 # prettier-java-next-line 2.11.5
 
 ## What's Changed

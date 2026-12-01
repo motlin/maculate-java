@@ -1,6 +1,6 @@
 {
   "repository": "jhipster/prettier-java",
   "branch": "main",
-  "commit": "17b0a314297e0d6941e9969ed7081fb6d7029062",
-  "release": "prettier-plugin-java@2.11.0"
+  "commit": "144b3a12b7e3700ec7480f3df17ff4be5d674c26",
+  "release": "prettier-plugin-java@2.12.0"
 }
